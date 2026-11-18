@@ -1,14 +1,13 @@
-📋 𝗖𝗵𝗮𝗻𝗴𝗲𝗹𝗼𝗴 v5.0.1
+📋 𝗖𝗵𝗮𝗻𝗴𝗲𝗹𝗼𝗴 v5.1.0  
 
 𝗚𝗲𝗻𝗲𝗿𝗮𝗹 𝗖𝗵𝗮𝗻𝗴𝗲𝘀  
-• Changed 🛸 to 🎃 for just this version  
-• Improved Timer UI  
-• Updated Magic 8 Ball UI  
-• Fixed frozen state Back Button bug  
+• Changed the icon back to 🛸  
+• Added Auto-Updater  
+• Added Advanced section to QM Configs, where qm_core view and auto-update toggle lives  
 
 ❓ 𝗪𝗵𝘆?  
-⮑ Its Halloween and there are various pieces of old UI  
+⮑ Not everyone wants to go to the Settings. Also, auto-updater only checks once every 2 weeks so its as unobtrusive as possible.  
 
 𝗦𝘁𝗮𝘁𝘀  
-• 892 Actions  
-• 105KB  
+• 992 Actions  
+• 107KB  
